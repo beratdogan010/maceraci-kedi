@@ -30,7 +30,7 @@ Zorluk yavaş yavaş artar:
 
 - İlk üç bölüm çok kolaydır.
 - Sonraki bölümlerde hareket eden ve üstünde beklenince düşen çatlak eşyalar gelir.
-- 3. bölümden itibaren fareler, 6. bölümden itibaren kurbağalar çıkar. Üstlerine basılırsa düşerler; yürürken çarpılırsa kediyi aşağı düşürürler.
+- 3. bölümden itibaren fareler, 6. bölümden itibaren kurbağalar çıkar. Üstlerine basılırsa düşerler yürürken çarpılırsa kediyi aşağı düşürürler.
 - Uzay bölümlerinde önceden uyarı veren göktaşları düşer; kalkan toplayan kedi bir çarpmadan korunur.
 - Son bölümde kedi eşini ve yavrularını bulur; oyun kısa bir son sahneyle biter.
 
