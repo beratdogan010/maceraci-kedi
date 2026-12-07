@@ -1,0 +1,6 @@
+{
+  "appId": "com.beratdogan.maceracikedi",
+  "appName": "Maceracı Kedi",
+  "webDir": "www",
+  "android": { "backgroundColor": "#000000" }
+}
