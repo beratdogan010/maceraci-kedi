@@ -3,6 +3,8 @@
 Kayıp ailesini arayan bir kedinin evden galaksiye uzanan zıplama macerası. Küçük çocuklar için hazırlanmış, ücretsiz ve reklamsız bir tarayıcı oyunu.
 
 **Oyna:** https://beratdogan010.github.io/maceraci-kedi/
+
+
 **G.play:** https://play.google.com/store/apps/details?id=com.beratdogan.maceracikedi
 ## Nasıl oynanır
 
